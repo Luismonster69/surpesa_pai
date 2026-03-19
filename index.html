@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<title>Surpresa 💙</title>
+
+<style>
+    body {
+        font-family: Arial;
+        text-align: center;
+        background: #f5f5f5;
+        padding-top: 100px;
+    }
+
+    button {
+        padding: 15px 30px;
+        font-size: 18px;
+        margin: 10px;
+        cursor: pointer;
+        border: none;
+        border-radius: 10px;
+    }
+
+    #sim {
+        background-color: #4CAF50;
+        color: white;
+    }
+
+    #nao {
+        background-color: #f44336;
+        color: white;
+        position: absolute;
+    }
+
+    #conteudo {
+        display: none;
+        margin-top: 50px;
+    }
+
+    img {
+        max-width: 300px;
+        border-radius: 15px;
+        margin-top: 20px;
+    }
+</style>
+</head>
+
+<body>
+
+<h1>Queres ver uma surpresa? 🎁</h1>
+
+<button id="sim" onclick="mostrar()">SIM</button>
+<button id="nao" onmouseover="fugir()">NÃO</button>
+
+<div id="conteudo">
+    <h2>💙 Feliz Dia do Pai 💙</h2>
+    <p>
+        Mas na verdade… o Dia do Pai não é só hoje.<br>
+        É todos os dias.<br><br>
+
+        É em cada conselho que me dás,<br>
+        em cada vez que estás lá para mim,<br>
+        mesmo quando não digo nada.<br><br>
+
+        Obrigado por tudo o que fazes,<br>
+        pela paciência, pelo apoio e por nunca desistires de mim.<br><br>
+
+        Tenho muita sorte em ter um pai como tu.<br>
+        És, sem dúvida, o melhor do mundo ❤️
+    </p>
+
+    <!-- TROCA A IMAGEM AQUI -->
+    <img src="foto.jpg" alt="Nós os dois">
+</div>
+
+<script>
+function mostrar() {
+    document.getElementById("conteudo").style.display = "block";
+}
+
+function fugir() {
+    let btn = document.getElementById("nao");
+    btn.style.top = Math.random() * window.innerHeight + "px";
+    btn.style.left = Math.random() * window.innerWidth + "px";
+}
+</script>
+
+</body>
+</html>
